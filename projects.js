@@ -270,31 +270,31 @@ window.PORTFOLIO = {
             "title": "Installer une pratique de recherche continue",
             "text": "Au-delà de ces deux chantiers, j’ai mené des entretiens utilisateurs et des tests de prototypes pour mieux comprendre les usages des produits Phenix. Nous avons convenu de poursuivre les entretiens une à deux fois par mois, indépendamment des sujets spécifiques, afin d’enrichir progressivement notre connaissance des utilisateurs.",
             "image": "assets/phenix-interviews.webp",
-            "caption": "Entretiens à distance et sessions de recherche en présentiel (portfolio, p. 3 et 4). Certains visages étaient déjà floutés dans le document original."
+            "caption": "Entretiens à distance et sessions de recherche en présentiel"
           },
           {
             "title": "01 / Connect : retrouver la logique d’un outil métier",
             "text": "Connect est la plateforme historique qui permet de suivre les dons d’un magasin à une association. Au fil des années, chaque nouveau besoin avait donné lieu à de nouvelles fonctionnalités. L’outil était devenu difficile à prendre en main sans formation, et les passations entre acteurs étaient complexes.\n\nComment permettre aux différents utilisateurs de travailler de manière plus autonome, sans perdre les spécificités de leurs métiers ?",
             "image": "assets/phenix-before.webp",
-            "caption": "Connect avant la refonte : calendrier et tableau de suivi des dons. Portfolio, p. 8."
+            "caption": "Connect avant la refonte : calendrier et tableau de suivi des dons"
           },
           {
             "title": "Comprendre ce qui se cache derrière les écrans",
             "text": "J’ai commencé par un audit des fonctionnalités existantes. Il a fait apparaître des doublons et des boucles de rétroaction susceptibles de multiplier les appels serveur et de provoquer des erreurs de sauvegarde. Ces constats techniques complétaient un problème d’usage : la dépendance aux responsables de magasin pour certaines opérations.\n\nEn accompagnant les opérateurs terrain dans différentes enseignes, j’ai recensé les actions réalisées, les rôles concernés et la fréquence de chaque usage. Cette lecture du produit par les tâches, plutôt que par ses écrans, a servi de base aux ateliers avec les Product Owners.",
             "image": "assets/phenix-connect-workshop.webp",
-            "caption": "Séance de travail à distance pendant la conception de Connect (portfolio, p. 9)."
+            "caption": "Séance de travail à distance pendant la conception de Connect "
           },
           {
             "title": "Repartir de la donnée, plutôt que des fonctionnalités",
             "text": "Au cours des ateliers, nous avons identifié deux piliers pour la nouvelle architecture : importer les documents de données magasin et exploiter les informations qu’ils contiennent. L’import est à l’origine de nombreuses actions et devait rester visible en permanence. Les parcours devaient ensuite être définis selon le type de document et le rôle de l’utilisateur.\n\nCette approche nous a permis de factoriser des fonctionnalités et de repenser les dépendances avant de dessiner l’interface.",
             "image": "assets/phenix-mapping.webp",
-            "caption": "Cartographie des usages et des parcours de Connect. Portfolio, p. 8."
+            "caption": "Cartographie des usages et des parcours de Connect"
           },
           {
             "title": "Tester la structure avant de soigner l’interface",
             "text": "La cartographie nous a permis de confronter rapidement les tunnels d’action aux besoins identifiés. Nous sommes restés longtemps en wireframes pour éprouver les décisions progressivement, notamment les dépendances entre actions et les spécificités de chaque rôle. La recherche et les tests utilisateurs accompagnaient cette phase de conception.",
             "image": "assets/phenix-wireframes.webp",
-            "caption": "Wireframes utilisés pour explorer la nouvelle organisation. Portfolio, p. 9."
+            "caption": "Wireframes utilisés pour explorer la nouvelle organisation"
           },
           {
             "title": "Une nouvelle plateforme, plutôt qu’une succession de corrections",
@@ -310,37 +310,37 @@ window.PORTFOLIO = {
             "title": "Observer les usages en magasin",
             "text": "Je me suis rendu en magasin pour observer les méthodes des employés libre-service, leurs habitudes et les contraintes liées à la gestion des rayons.",
             "image": "assets/phenix-field-observations.webp",
-            "caption": "Observations en magasin, au plus près des usages des équipes (portfolio, p. 5)."
+            "caption": "Observations en magasin, au plus près des usages des équipes"
           },
           {
             "title": "Co-concevoir avec les équipes métier",
             "text": "Nous avons réuni des collaborateurs de Phenix et des acteurs du métier pour mettre en commun leurs différentes expertises et imaginer des solutions adaptées aux contraintes du terrain.",
             "image": "assets/phenix-codesign-workshops.webp",
-            "caption": "Ateliers de co-conception avec les équipes (portfolio, p. 5)."
+            "caption": "Ateliers de co-conception avec les équipes"
           },
           {
             "title": "Explorer rapidement des pistes de conception",
             "text": "Un atelier Crazy 8 nous a permis de multiplier les hypothèses et de les confronter rapidement aux besoins identifiés.",
             "image": "assets/phenix-crazy8.webp",
-            "caption": "Pistes de conception issues de l’atelier Crazy 8 (portfolio, p. 5)."
+            "caption": "Pistes de conception issues de l’atelier Crazy 8"
           },
           {
             "title": "Tester les prototypes en conditions réelles",
             "text": "En suivant les employés pendant des journées entières et dans plusieurs enseignes, nous avons découvert des particularités dans la gestion des produits qui n’étaient pas évidentes lors de la conception initiale.",
             "image": "assets/phenix-field-testing.webp",
-            "caption": "Essais terrain et échanges avec les employés en rayon (portfolio, p. 6)."
+            "caption": "Essais terrain et échanges avec les employés en rayon"
           },
           {
             "title": "Faire évoluer les prototypes en magasin",
             "text": "L’application a évolué au rythme des essais terrain. Les versions successives ont permis d’affiner les parcours de création d’espace, d’ajout de produit et de suivi des dates, en tenant compte des pratiques existantes.",
             "image": "assets/phenix-iterations.webp",
-            "caption": "Quatre versions successives des prototypes (V01, V02, V04 et V05). Portfolio, p. 6."
+            "caption": "Quatre versions successives des prototypes (V01, V02, V04 et V05)."
           },
           {
             "title": "Le date picker : trouver la bonne interaction pour un geste répété",
             "text": "Les tests en magasin nous ont fait prendre conscience d’un point de friction essentiel : la sélection des nouvelles dates de péremption. Répété tout au long de la journée, ce geste pouvait devenir fastidieux et source d’erreur.\n\nNous avons exploré plusieurs modes de saisie et de sélection, puis testé ces variantes auprès des utilisateurs. C’est finalement le principe du calendrier glissant qui a été retenu : les employés se montraient plus à l’aise avec cette interaction lors de nos tests.\n\nCette expérience m’a rappelé l’importance de ne pas présumer de la pertinence d’un composant, même lorsqu’il s’agit d’une interaction aussi courante que la sélection d’une date.",
             "image": "assets/phenix-datepicker.webp",
-            "caption": "Variantes de sélection et de saisie des dates testées pendant la conception. Portfolio, p. 6."
+            "caption": "Variantes de sélection et de saisie des dates testées pendant la conception."
           },
           {
             "title": "Un outil conçu pour le terrain",
@@ -382,7 +382,7 @@ window.PORTFOLIO = {
             "title": "Understanding the work behind the screens",
             "text": "I started by auditing the existing features. The audit revealed duplicated functionality and feedback loops that could increase server calls and cause saving errors. These technical findings complemented a usability issue: users depended on store managers for certain operations.\n\nBy shadowing field operators across different retailers, I mapped actions, user roles and the frequency of each task. This task-based understanding of the product formed the basis of workshops with product owners.",
             "image": "assets/phenix-connect-workshop.webp",
-            "caption": "Remote working session during the design of Connect (portfolio, p. 9)."
+            "caption": "Remote working session during the design of Connect"
           },
           {
             "title": "Starting with data rather than features",
@@ -394,7 +394,7 @@ window.PORTFOLIO = {
             "title": "Testing the structure before refining the interface",
             "text": "The action map allowed us to quickly compare workflows with the needs we had identified. We stayed at wireframe level for an extended period to test decisions gradually, including dependencies between actions and role-specific requirements. Ongoing research and user testing supported this design phase.",
             "image": "assets/phenix-wireframes.webp",
-            "caption": "Wireframes exploring the new organisation. Portfolio, p. 9."
+            "caption": "Wireframes exploring the new organisation"
           },
           {
             "title": "A new platform rather than a series of fixes",
@@ -410,7 +410,7 @@ window.PORTFOLIO = {
             "title": "Observing how staff work in stores",
             "text": "I visited stores to observe how retail staff worked, their routines and the constraints involved in managing shelves.",
             "image": "assets/phenix-field-observations.webp",
-            "caption": "In-store observations of staff working practices (portfolio, p. 5)."
+            "caption": "In-store observations of staff working practices"
           },
           {
             "title": "Co-designing with retail specialists",
@@ -422,25 +422,25 @@ window.PORTFOLIO = {
             "title": "Exploring design ideas quickly",
             "text": "A Crazy 8 workshop allowed us to generate multiple hypotheses and quickly compare them with the needs we had identified.",
             "image": "assets/phenix-crazy8.webp",
-            "caption": "Design ideas from the Crazy 8 workshop (portfolio, p. 5)."
+            "caption": "Design ideas from the Crazy 8 workshop"
           },
           {
             "title": "Testing prototypes in real working conditions",
             "text": "By spending full days with staff across different retailers, we discovered specific product-management needs that had not been obvious during the initial design phase.",
             "image": "assets/phenix-field-testing.webp",
-            "caption": "Field trials and conversations with staff in the aisles (portfolio, p. 6)."
+            "caption": "Field trials and conversations with staff in the aisles"
           },
           {
             "title": "Evolving prototypes in the field",
             "text": "The application evolved through regular field trials. Successive versions helped refine workflows for creating shelf spaces, adding products and tracking dates while respecting existing work practices.",
             "image": "assets/phenix-iterations.webp",
-            "caption": "Four successive prototype versions (V01, V02, V04 and V05). Portfolio, p. 6."
+            "caption": "Four successive prototype versions (V01, V02, V04 and V05)."
           },
           {
             "title": "The date picker: finding the right interaction for a repeated task",
             "text": "In-store testing highlighted an important point of friction: selecting new expiry dates. Repeated throughout the day, this task could become tedious and prone to errors.\n\nWe explored several ways of entering and selecting dates, then tested the variants with users. We ultimately chose the scrolling calendar because staff were more comfortable with this interaction during testing.\n\nThis experience reminded me not to assume that a component is suitable, even for an interaction as familiar as selecting a date.",
             "image": "assets/phenix-datepicker.webp",
-            "caption": "Date entry and selection variants explored during design. Portfolio, p. 6."
+            "caption": "Date entry and selection variants explored during design."
           },
           {
             "title": "A tool designed for real working conditions",
