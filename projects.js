@@ -1,6 +1,6 @@
 window.PORTFOLIO = {
   "config": {
-    "formEndpoint": "",
+    "formEndpoint": "https://formspree.io/f/xwlbpkga",
     "email": "leandre.renouard@gmail.com",
     "home": {
       "portrait": "assets/portrait.jpg",
