@@ -108,8 +108,8 @@ window.HOME_DEFAULTS = {
         "2008–2012"
       ]
     ],
-    "talkLabel": "CONFÉRENCE · TOULOUSE GAME DEV · 18.02.2026",
-    "talkTitle": "Comment sortir un jeu full indé tout en conservant notre santé mentale ?",
+    "talkLabel": "TOULOUSE GAME DEV · 18.02.2026",
+    "talkTitle": "Conférence : Comment sortir un jeu full indé tout en conservant notre santé mentale ?",
     "talkDesc": "Retour d’expérience avec Tara Zhong, autour de Grime & Gold.",
     "talkButton": "Voir la conférence"
   },
@@ -221,8 +221,8 @@ window.HOME_DEFAULTS = {
         "2008–2012"
       ]
     ],
-    "talkLabel": "TALK · TOULOUSE GAME DEV · 18.02.2026",
-    "talkTitle": "How can we release an independent game while protecting our mental health?",
+    "talkLabel": "TOULOUSE GAME DEV · 18.02.2026",
+    "talkTitle": "Talk: How can we release an independent game while protecting our mental health?",
     "talkDesc": "A retrospective with Tara Zhong, centred on Grime & Gold.",
     "talkButton": "Watch the talk"
   }

@@ -112,8 +112,8 @@ window.PORTFOLIO = {
             "2008–2012"
           ]
         ],
-        "talkLabel": "CONFÉRENCE · TOULOUSE GAME DEV · 18.02.2026",
-        "talkTitle": "Comment sortir un jeu full indé tout en conservant notre santé mentale ?",
+        "talkLabel": "TOULOUSE GAME DEV · 18.02.2026",
+        "talkTitle": "Conférence : Comment sortir un jeu full indé tout en conservant notre santé mentale ?",
         "talkDesc": "Retour d’expérience avec Tara Zhong, autour de Grime & Gold.",
         "talkButton": "Voir la conférence"
       },
@@ -225,8 +225,8 @@ window.PORTFOLIO = {
             "2008–2012"
           ]
         ],
-        "talkLabel": "TALK · TOULOUSE GAME DEV · 18.02.2026",
-        "talkTitle": "How can we release an independent game while protecting our mental health?",
+        "talkLabel": "TOULOUSE GAME DEV · 18.02.2026",
+        "talkTitle": "Talk: How can we release an independent game while protecting our mental health?",
         "talkDesc": "A retrospective with Tara Zhong, centred on Grime & Gold.",
         "talkButton": "Watch the talk"
       }
@@ -1057,8 +1057,8 @@ window.PORTFOLIO = {
       ],
       "visible": true,
       "fr": {
-        "title": "Créer un jeu indépendant sans s’épuiser à le produire",
-        "summary": "Un jeu de gestion et d’alchimie réalisé à trois, de la game jam à la sortie sur Steam le 20 janvier 2026. Un an et demi de création, de décisions collectives et d’apprentissage sur les conditions de production d’un jeu indépendant.",
+        "title": "Mener un jeu indépendant jusqu’à sa sortie, à trois",
+        "summary": "Un jeu de gestion et d’alchimie réalisé à trois, de la game jam à la sortie sur Steam le 20 janvier 2026. Un an et demi de création, de décisions collectives et d’organisation autour des disponibilités de chacun.",
         "sections": [
           {
             "title": "De la game jam à un projet indépendant",
@@ -1111,7 +1111,7 @@ window.PORTFOLIO = {
           },
           {
             "title": "S’organiser à trois, à distance",
-            "text": "Nous travaillions à distance, en parallèle de nos autres activités professionnelles, avec des disponibilités différentes. Nous centralisions nos documents et le suivi de la production dans un Google Drive partagé. Les décisions de game design étaient collectives et, à trois, nous arrivions généralement à trouver un consensus.\n\nDeux d’entre nous avaient tendance à vouloir élargir le périmètre du jeu. La présence d’une troisième personne, plus pragmatique, nous aidait à garder les pieds sur terre. Les points réguliers et les moments de travail ensemble, même à distance, étaient précieux.\n\nLe tableau Miro complétait notre documentation sur Google Drive. Nous y regroupions les réflexions sur le lore, les retours des playtests, les échanges de production et les sujets à retravailler. Ce support commun nous permettait de garder une trace de nos discussions et de nos décisions.",
+            "text": "Nous travaillions à distance, en parallèle de nos activités professionnelles, avec des disponibilités différentes. Notre ambition était de construire une organisation de micro-équipe indépendante qui nous permette de faire avancer le jeu sans imposer le même rythme à chacun. Nous centralisions nos documents et le suivi de la production dans un Google Drive partagé. Les décisions de game design étaient collectives et, à trois, nous arrivions généralement à trouver un consensus.\n\nDeux d’entre nous avaient tendance à vouloir élargir le périmètre du jeu. La présence d’une troisième personne, plus pragmatique, nous aidait à garder les pieds sur terre. Les points réguliers et les moments de travail ensemble, même à distance, étaient précieux.\n\nNotre tableau Miro complétait cette documentation : lore, retours de playtests, échanges de production et sujets à retravailler. Ce support commun nous permettait de garder une trace de nos discussions et de nos décisions.",
             "image": "assets/grime-gdd-playtests.webp",
             "caption": "Extrait du GDD : recherches d’ambiance, retours de playtests et suivi de production."
           },
@@ -1131,31 +1131,31 @@ window.PORTFOLIO = {
           },
           {
             "title": "Du jeu de game jam au jeu commercialisé",
-            "text": "Grime & Gold est sorti sur Steam le 20 janvier 2026. Nous sommes crédités tous les trois en tant que développeurs et éditeurs du jeu. Le passage à la commercialisation est un résultat concret de cette production indépendante.\n\nLe jeu est présenté comme une expérience de gestion et de survie de courte durée, centrée sur la combinaison de cartes et la découverte de recettes.\n\nAu-delà de la sortie elle-même, ce projet représente pour moi le plaisir retrouvé de créer avec une équipe attentive aux autres. Je retiens autant les apprentissages humains que les choix de conception.",
+            "text": "Grime & Gold est sorti sur Steam le 20 janvier 2026. Nous sommes crédités tous les trois en tant que développeurs et éditeurs du jeu. Le passage à la commercialisation est un résultat concret de cette production indépendante.\n\nLe jeu est présenté comme une expérience de gestion et de survie de courte durée, centrée sur la combinaison de cartes et la découverte de recettes.\n\nPour nous, la réussite du projet tient aussi à sa réalisation dans le cadre d’une petite équipe à distance, avec des contraintes de temps et des disponibilités différentes.",
             "url": "https://store.steampowered.com/app/3165090/GrimeGold/",
             "linkLabel": "Découvrir le jeu sur Steam",
             "image": "assets/grime-keyart-2.jpg",
             "caption": "Key art de Grime & Gold pour la communication du jeu."
           },
           {
-            "title": "Faire de la place à la santé mentale",
-            "text": "Au début de la production, je traversais encore une période de dépression et de burnout. Cela influençait forcément ma manière de travailler. Ce qui a rendu le projet possible pour moi, c’est le soutien des deux autres membres de l’équipe, qui ont adapté leurs attentes et la charge de travail à mon état, sans pression ni jugement.\n\nAu fil de mon rétablissement, travailler sur le jeu m’a aidé à retrouver confiance en moi, estime de mon travail et envie de créer. Cette expérience m’a aussi rappelé que le soutien doit aller dans les deux sens : l’un de nous a fini par porter une charge mentale trop importante. Les points d’équipe, les pauses et la possibilité de revoir les priorités sont essentiels."
+            "title": "Maintenir un rythme de production soutenable",
+            "text": "Nous souhaitions construire une organisation compatible avec le temps que chacun pouvait réellement consacrer au projet. Cela impliquait d’ajuster nos attentes, de revoir les priorités et d’accepter que la production puisse prendre plus de temps que prévu.\n\nNous tenions aussi à rester attentifs à la santé mentale de chacun. Les points réguliers et les moments de travail partagés nous aidaient à maintenir le lien. Avec le recul, il aurait été préférable de mieux répartir la coordination du projet et de prévoir davantage de moments pour faire le point sur la charge de travail collective."
           },
           {
             "title": "Ce que je changerais lors d’une prochaine production",
-            "text": "Mieux communiquer : au début, j’avais tendance à m’effacer plutôt qu’à expliquer que j’avais besoin de temps. Je communiquerais plus tôt sur mes disponibilités et mes limites.\n\nPartager la gestion du projet : concentrer cette responsabilité sur une seule personne était trop lourd pour une si petite équipe.\n\nRepenser les playtests : nous avons parfois sollicité trop de joueurs en même temps. Des sessions d’environ cinq personnes auraient été plus faciles à gérer et suffisantes pour notre démarche.\n\nAnticiper le marketing : nous avons repoussé ce travail trop longtemps. À l’approche de la sortie, nous étions fiers du jeu, mais nous manquions encore de clarté sur son public et sur la manière de l’atteindre."
+            "text": "Communiquer plus tôt sur les disponibilités : anticiper les périodes de moindre disponibilité et ajuster ensemble les objectifs de production.\n\nPartager la gestion du projet : concentrer cette responsabilité sur une seule personne était trop lourd pour une si petite équipe.\n\nRepenser les playtests : nous avons parfois sollicité trop de joueurs en même temps. Des sessions d’environ cinq personnes auraient été plus faciles à gérer et suffisantes pour notre démarche.\n\nAnticiper le marketing : nous avons repoussé ce travail trop longtemps. À l’approche de la sortie, nous étions fiers du jeu, mais nous manquions encore de clarté sur son public et sur la manière de l’atteindre."
           },
           {
             "title": "Partager notre expérience au Toulouse Game Dev",
-            "text": "Le 18 février 2026, Tara Zhong et moi avons été invités par Toulouse Game Dev à partager notre retour d’expérience sur la production et le lancement d’un jeu indépendant. Cette intervention reprend en grande partie le post-mortem personnel que j’avais rédigé avant la sortie. Nous y abordons notamment la santé mentale, la charge de travail et les limites humaines de la production.",
+            "text": "Le 18 février 2026, Tara Zhong et moi avons été invités par Toulouse Game Dev à partager notre retour d’expérience sur la production et le lancement d’un jeu indépendant. Nous y abordons l’organisation d’une petite équipe, la répartition des responsabilités, la gestion du temps et l’importance de préserver un rythme de travail soutenable.",
             "url": "https://www.youtube.com/watch?v=smup0RPSmhA&t=0s",
             "linkLabel": "Regarder la conférence depuis 00:00"
           }
         ]
       },
       "en": {
-        "title": "Making an independent game without burning out",
-        "summary": "A management and alchemy game made by three creators, from game jam to Steam release on 20 January 2026. A year and a half of creation, collective decisions and learning about the conditions of independent game production.",
+        "title": "Taking an independent game from prototype to release as a team of three",
+        "summary": "A management and alchemy game made by three people, from a game jam to its Steam release on 20 January 2026. Eighteen months of creative work, shared decisions and production organised around each team member’s availability.",
         "sections": [
           {
             "title": "From game jam to independent production",
@@ -1208,7 +1208,7 @@ window.PORTFOLIO = {
           },
           {
             "title": "Working remotely as a team of three",
-            "text": "We worked remotely alongside our other professional commitments, with different levels of availability. We used a shared Google Drive and common documents to organise production. Game design decisions were collective and, as a team of three, we generally managed to find consensus.\n\nTwo of us tended to overscope. Having a third, more grounded person helped keep us realistic. Regular check-ins and occasional sessions working together, even remotely, were valuable.\n\nThe Miro board complemented our Google Drive documentation. It brought together lore explorations, playtest feedback, production discussions and topics to revisit. This shared space helped us keep track of conversations and decisions.",
+            "text": "We worked remotely alongside our professional commitments, with different levels of availability. Our aim was to build a tiny independent team that could keep the game moving without expecting everyone to work at the same pace. We centralised our documentation and production tracking in a shared Google Drive. Game design decisions were made collectively, and with only three of us, we could generally reach a consensus.\n\nTwo of us tended to expand the scope of the game. Having a third, more pragmatic teammate helped us keep our ambitions grounded. Regular check-ins and occasional shared work sessions, even remotely, were valuable.\n\nOur Miro board complemented this documentation, bringing together lore, playtest feedback, production discussions and areas to revisit. It helped us keep a record of our conversations and decisions.",
             "image": "assets/grime-gdd-playtests.webp",
             "caption": "Extract from the GDD: mood explorations, playtest feedback and production tracking."
           },
@@ -1228,23 +1228,23 @@ window.PORTFOLIO = {
           },
           {
             "title": "From game jam to commercial release",
-            "text": "Grime & Gold was released on Steam on 20 January 2026. All three of us are credited as developers and publishers. Reaching commercial release is a tangible outcome of this independent production.\n\nThe game is presented as a short management and survival experience centred on combining cards and discovering recipes.\n\nBeyond the release itself, this project represents rediscovering the pleasure of creating alongside supportive teammates. I value the human lessons as much as the design decisions.",
+            "text": "Grime & Gold was released on Steam on 20 January 2026. All three of us are credited as developers and publishers. Reaching commercial release is a tangible outcome of this independent production.\n\nThe game is presented as a short management and survival experience centred on combining cards and discovering recipes.\n\nFor us, the achievement also lies in completing the project as a small remote team with different schedules and availability.",
             "url": "https://store.steampowered.com/app/3165090/GrimeGold/",
             "linkLabel": "View the game on Steam",
             "image": "assets/grime-keyart-2.jpg",
             "caption": "Grime & Gold key art for the game’s promotional materials."
           },
           {
-            "title": "Making room for mental health",
-            "text": "When production began, I was still dealing with depression and burnout. It inevitably shaped how I approached the work. What made the project possible for me was the support of my two teammates, who adapted their expectations and workload to my mental state without pressure or judgment.\n\nAs my mental health improved, working on the game helped me rebuild confidence, pride in my work and the desire to create again. It also reminded me that support needs to go both ways: one of us ended up carrying too much mental load. Team check-ins, breaks and the ability to reassess priorities matter."
+            "title": "Maintaining a sustainable production pace",
+            "text": "We wanted to build a way of working that reflected the time each person could actually dedicate to the project. This meant adjusting expectations, revisiting priorities and accepting that production might take longer than originally planned.\n\nWe also wanted to pay attention to everyone’s mental health. Regular check-ins and shared work sessions helped us stay connected. In hindsight, we would have benefited from sharing project coordination more evenly and setting aside more time to review the team’s workload together."
           },
           {
             "title": "What I would do differently next time",
-            "text": "Communicate earlier: initially, I tended to disappear rather than explain that I needed time. I would be clearer about my availability and limits.\n\nShare project management: placing that responsibility on one person was too much for such a small team.\n\nRethink playtesting: we often involved too many players at once. Sessions of around five people would have been sufficient and less overwhelming for us.\n\nStart marketing earlier: we postponed it for too long. As release approached, we were proud of the game but still unsure who exactly it was for and how best to reach that audience."
+            "text": "Communicate availability earlier: anticipate periods of limited availability and adjust production goals together.\n\nShare project management: placing that responsibility on one person was too much for such a small team.\n\nRethink playtesting: we often involved too many players at once. Sessions of around five people would have been sufficient and easier to manage for our approach.\n\nStart marketing earlier: we postponed it for too long. As release approached, we were proud of the game but still unsure who exactly it was for and how best to reach that audience."
           },
           {
             "title": "Sharing our experience at Toulouse Game Dev",
-            "text": "On 18 February 2026, Tara Zhong and I were invited by Toulouse Game Dev to share our experience producing and launching an independent game. The talk draws largely on the personal post-mortem I wrote before release. It covers mental health, workload and the human limits of production.",
+            "text": "On 18 February 2026, Tara Zhong and I were invited by Toulouse Game Dev to share our experience producing and launching an independent game. The talk covers working in a small team, sharing responsibilities, managing time and maintaining a sustainable production pace.",
             "url": "https://www.youtube.com/watch?v=smup0RPSmhA&t=0s",
             "linkLabel": "Watch the talk from 00:00"
           }
